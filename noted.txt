@@ -1,0 +1,8 @@
+npm install prisma @prisma/client
+
+
+https://www.prisma.io/docs/guides/nextjs
+
+npx prisma format
+npx prisma generate
+npx prisma db push
